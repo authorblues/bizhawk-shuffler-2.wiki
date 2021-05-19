@@ -2,6 +2,7 @@
 1. [download](https://github.com/authorblues/bizhawk-shuffler-2/archive/refs/heads/main.zip) 
 and unpack `shuffler.lua` and related folders into the same directory
     * `shuffler-src/` = auxilliary scripts, config backup, and helper files (DO NOT MODIFY)
+    * `plugins/` = plugins for custom functionality
     * `output-info/` = text files for streaming/broadcast software (files explained below)
 2. run `shuffler.lua` in Bizhawk (before loading any game) but **DO NOT** complete the setup
 3. place roms in the `games/` folder created by the script (more games can be added later)
