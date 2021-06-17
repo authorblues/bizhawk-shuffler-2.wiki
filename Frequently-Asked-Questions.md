@@ -1,0 +1,15 @@
+### How do I update to the newest version of the Bizhawk Shuffler?
+
+Delete the entire `bizhawk-shuffler-2` folder and start from scratch. For real. I know that maybe isn't what you want to hear, but I promise you're gonna save yourself so many headaches. Different files change all the time, and even config files may not be compatible across versions. Just delete the folder and [follow the setup instructions again](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Setup-Instructions). It's an easy process.
+
+***
+
+### Can I add more games while I have a session in progress?
+
+Yes! To do this, you can add (or if needed, remove) some games from the `games/` folder, but you must delete the auto-generated `.games-list.txt` (located in the `games/` folder) file for the changes to take effect. If you fail to delete this file, your changes will not take effect. **Do not try to edit this file manually.** Just delete it and it will be regenerated automatically.
+
+***
+
+### Can I mix games from different platforms?
+
+Yes! If you are trying to capture the footage for a broadcast, games from different consoles will likely resize the Bizhawk window to different sizes. If you cannot come up with a better way to account for this, your best option might just be making the Bizhawk window fullscreen and then capture it at its consistent fullscreen size.
