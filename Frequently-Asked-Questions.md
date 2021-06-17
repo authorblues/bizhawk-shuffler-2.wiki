@@ -8,6 +8,8 @@ Delete the entire `bizhawk-shuffler-2` folder and start from scratch. For real. 
 
 Yes! You can safely close Bizhawk at any time and the state of your session will be saved for you to resume at a later date (all of the info is saved in a file called `config.lua`). When you want to resume your session, just check the box that says "Resume a session?" in the bottom left of the setup window, and then press the "Resume Previous Session" button to continue. The values in the setup window will be ignored in this situation, and your previous settings will be loaded.
 
+![A screenshot demonstrating how to resume a session using the setup window.](https://github.com/authorblues/bizhawk-shuffler-2/raw/assets/setup-instructions/setup-window-resuming.png)
+
 ***
 
 ### Can I add more games while I have a session in progress?
