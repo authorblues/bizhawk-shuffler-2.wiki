@@ -19,13 +19,19 @@ and unpack the `bizhawk-shuffler-2` folder into your Bizhawk installation direct
 
 ![An example of the Bizhawk shuffler setup window for reference.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/setup-instructions/step-4-setup-window.png)
 
-* Seed - this value is the seed for the random number generator (if racing with another person, choose same seed)
-* Minimum Swap Time - minimum number of seconds between game swaps
-* Maximum Swap Time - maximum number of seconds between game swaps
-* Resuming a run? - check this box to resume a previous session (uses stored config from `shuffler-src/config.lua`)
+* Seed - this value is the seed for the random number generator (if racing with another person, you may wish to choose same seed)
+* Min/Max Swap Time - minimum and maximum number of seconds between game swaps
+* Shuffler Swap Order - how should the shuffler decide in what order games should appear? 
 * Hotkey: Completed Game - this is the hotkey (combo?) you will press to mark a game as complete
     * if background input is not enabled on Bizhawk, this hotkey may not work predictably
-* Game Plugin - a custom script to provide specialized functionality (usually you will leave this as `[None]`)
+* Setup Plugins - open window for enabling and configuring special plugins
+* Resuming a run? - check this box to resume a previous session (uses stored config from `shuffler-src/config.lua`)
+
+## PLUGINS:
+
+![An example of the Bizhawk shuffler plugins window for reference.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/setup-instructions/step-5-plugin-window.png)
+
+Select a plugin from the dropdown menu and press "Select" to load its information **(this does not enable the plugin)**. An "Enabled" checkbox will appear. Checking this box will enable the plugin and reveal any settings for you to configure. Once you have enabled and configured plugins, press the "Save and Close" button _(just closing the window will discard any changes you have made)_.
 
 ## OUTPUT FILES:
 * `current-game.txt` - name of current game (based on filename, minus the extension)
