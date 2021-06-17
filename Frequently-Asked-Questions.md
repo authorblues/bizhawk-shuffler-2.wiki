@@ -4,6 +4,12 @@ Delete the entire `bizhawk-shuffler-2` folder and start from scratch. For real. 
 
 ***
 
+### Can I pause/resume/continue a session?
+
+Yes! You can safely close Bizhawk at any time and the state of your session will be saved for you to resume at a later date (all of the info is saved in a file called `config.lua`). When you want to resume your session, just check the box that says "Resume a session?" in the bottom left of the setup window, and then press the "Resume Previous Session" button to continue. The values in the setup window will be ignored in this situation, and your previous settings will be loaded.
+
+***
+
 ### Can I add more games while I have a session in progress?
 
 Yes! To do this, you can add (or if needed, remove) some games from the `games/` folder, but you must delete the auto-generated `.games-list.txt` (located in the `games/` folder) file for the changes to take effect. If you fail to delete this file, your changes will not take effect. **Do not try to edit this file manually.** Just delete it and it will be regenerated automatically.
