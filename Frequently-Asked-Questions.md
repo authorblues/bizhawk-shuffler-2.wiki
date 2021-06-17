@@ -20,4 +20,6 @@ Yes! To do this, you can add (or if needed, remove) some games from the `games/`
 
 ### Can I mix games from different platforms?
 
-Yes! If you are trying to capture the footage for a broadcast, games from different consoles will likely resize the Bizhawk window to different sizes. If you cannot come up with a better way to account for this, your best option might just be making the Bizhawk window fullscreen and then capture it at its consistent fullscreen size.
+Yes! The Bizhawk Shuffler supports any game on any platform that Bizhawk supports. If you are trying to capture the footage for a broadcast, games from different consoles will likely resize the Bizhawk window to different sizes. If you cannot come up with a better way to account for this, your best option might just be making the Bizhawk window fullscreen and then capture it at its consistent fullscreen size.
+
+Some game data formats come in multiple files. Many of them are handled carefully by the shuffler to ensure that it recognizes them as one single game, but if you are playing on an obscure platform and the Bizhawk Shuffler doesn't behave in the way you expect it to, [open an issue on the issue tracker](https://github.com/authorblues/bizhawk-shuffler-2/issues).
