@@ -14,6 +14,7 @@ and unpack the `bizhawk-shuffler-2` folder into your Bizhawk installation direct
 
 4. NOW complete the setup form - settings are explained below
 5. Press your chosen hotkey (default: `Ctrl+Shift+End`) to mark a game as complete
+6. Even if everything is working, [you may want to browse the Frequently Asked Questions](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Frequently-Asked-Questions) to check to see if there is anything else you might need to know
 
 ## SETTINGS:
 
