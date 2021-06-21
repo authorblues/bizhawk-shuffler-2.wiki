@@ -1,4 +1,4 @@
-### I'm getting an error when I run the Shuffler script: "NLuaScriptException: <script name ending in .lua>"
+### I'm getting an error when I run the Shuffler script: "NLuaScriptException: some-script.lua"
 
 Yeah, Bizhawk's Lua binding suck, huh? That blows, sorry. First, make sure you have [followed the setup instructions](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Setup-Instructions) regarding setting the correct Lua Core. Once you've done that, try re-running the script a few times (open Bizhawk, run the script, if you get an error, close Bizhawk and repeat). As soon as I find a technical explanation for why this solution works, I'll be sure to add it here so that this answer sounds less stupid.
 
