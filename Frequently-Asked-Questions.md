@@ -1,3 +1,9 @@
+### I'm getting an error when I run the Shuffler script: "NLuaScriptException: <script name ending in .lua>"
+
+Yeah, Bizhawk's Lua binding suck, huh? That blows, sorry. First, make sure you have [followed the setup instructions](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Setup-Instructions) regarding setting the correct Lua Core. Once you've done that, try re-running the script a few times (open Bizhawk, run the script, if you get an error, close Bizhawk and repeat). As soon as I find a technical explanation for why this solution works, I'll be sure to add it here so that this answer sounds less stupid.
+
+***
+
 ### How do I update to the newest version of the Bizhawk Shuffler?
 
 Delete the entire `bizhawk-shuffler-2` folder and start from scratch. For real. I know that maybe isn't what you want to hear, but I promise you're gonna save yourself so many headaches. Different files change all the time, and even config files may not be compatible across versions. Just delete the folder and [follow the setup instructions again](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Setup-Instructions). It's an easy process.
