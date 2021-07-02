@@ -1,6 +1,6 @@
 ## INSTRUCTIONS:
 1. [Download](https://github.com/authorblues/bizhawk-shuffler-2/archive/refs/heads/main.zip) 
-and unpack the `bizhawk-shuffler-2` folder into your Bizhawk installation directory. _(Optional: Open Bizhawk and go to the `Config > Customize` menu. Under the advanced tab, change the Lua Core to `Lua+LuaInterface`, and restart Bizhawk if you made any changes)_
+and unpack the `bizhawk-shuffler-2` folder into your Bizhawk installation directory. If you already have a previous version of the shuffler installed, best to just delete it and reinstall from scratch. _(Optional: Open Bizhawk and go to the `Config > Customize` menu. Under the advanced tab, change the Lua Core to `Lua+LuaInterface`, and restart Bizhawk if you made any changes)_
 
 ![Demonstrating the bizhawk-shuffler-2 folder inside the Bizhawk installation directory.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/setup-instructions/step-1-unpack-folder.png)
 
