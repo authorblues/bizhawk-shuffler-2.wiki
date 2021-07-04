@@ -12,9 +12,9 @@ and unpack the `bizhawk-shuffler-2` folder into your Bizhawk installation direct
 
 ![Demonstrating the newly created games folder in the bizhawk-shuffler-2 directory.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/setup-instructions/step-3-games-folder.png)
 
-4. NOW complete the setup form - settings are explained below
-5. Press your chosen hotkey (default: `Ctrl+Shift+End`) to mark a game as complete
-6. Even if everything is working, [you may want to browse the Frequently Asked Questions](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Frequently-Asked-Questions) to check to see if there is anything else you might need to know
+4. At this point, you can complete the setup form - for a full explanation of the settings, check the section below on the shuffler settings.
+5. When you have completed your desired goal for a given game, press your chosen hotkey (default: `Ctrl+Shift+End`) while the game is active to mark it complete.
+6. Even if everything is working, [you may want to browse the Frequently Asked Questions](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Frequently-Asked-Questions) to check to see if there is anything else you might need to know.
 
 ## SETTINGS:
 
