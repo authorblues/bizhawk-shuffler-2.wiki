@@ -51,3 +51,7 @@ The "Enabled" button is added automatically, but the rest of the settings are ge
   * Optional key: `default` - if provided, the text box will start pre-filled with the value associated with this key
 
 [You can refer to existing plugins for examples of how to create your own settings.](https://github.com/authorblues/bizhawk-shuffler-2/tree/main/plugins) All methods receive a table containing the settings for your plugin that you can refer to. For instance, if you have a text setting named `color`, you can refer to the value of this setting via `settings.color` in any of the methods.
+
+## Sharing Your Plugin
+
+If you think your plugin might be of general interest to others and you've tested it thoroughly to ensure that it is free of any obvious bugs, feel free to create a pull request to have your plugin added upstream.
