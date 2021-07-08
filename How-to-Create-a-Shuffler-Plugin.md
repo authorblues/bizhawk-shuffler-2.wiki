@@ -50,4 +50,4 @@ The "Enabled" button is added automatically, but the rest of the settings are ge
   * Optional key: `datatype` - if provided, the contents of the text box will be restricted based on the `forms.textbox` Bizhawk Lua function
   * Optional key: `default` - if provided, the text box will start pre-filled with the value associated with this key
 
-[Check existing plugins for examples of settings.](https://github.com/authorblues/bizhawk-shuffler-2/tree/main/plugins)
+[You can refer to existing plugins for examples of how to create your own settings.](https://github.com/authorblues/bizhawk-shuffler-2/tree/main/plugins)
