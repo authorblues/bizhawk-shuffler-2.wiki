@@ -54,4 +54,4 @@ The "Enabled" button is added automatically, but the rest of the settings are ge
 
 ## Sharing Your Plugin
 
-If you think your plugin might be of general interest to others and you've tested it thoroughly to ensure that it is free of any obvious bugs, feel free to create a pull request to have your plugin added upstream.
+If you think your plugin might be of general interest to others and you've tested it thoroughly to ensure that it is free of any obvious bugs, feel free to create a pull request to have your plugin added to this repository.
