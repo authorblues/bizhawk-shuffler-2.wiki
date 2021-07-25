@@ -10,6 +10,12 @@ Delete the entire `bizhawk-shuffler-2` folder and start from scratch. For real. 
 
 ***
 
+### I'm playing Ocarina of Time Randomizer [or another N64 game] and the game crashes when the game swaps! Help me!
+
+Make sure you have followed [the instructions for setting up Bizhawk for Ocarina of Time Randomizer](https://wiki.ootrandomizer.com/index.php?title=Bizhawk#Emulator_Setup). The specific step that seems to be the culprit in most cases is enabling "Use Expansion Slot" under the N64 menu (only available when an N64 game is loaded). If this doesn't solve the problem, or you experience any other unexpected behavior, please open an issue in the issue tracker.
+
+***
+
 ### Can I pause/resume/continue a session?
 
 Yes! You can safely close Bizhawk at any time and the state of your session will be saved for you to resume at a later date (all of the info is saved in a file called `config.lua`). When you want to resume your session, just check the box that says "Resume a session?" in the bottom left of the setup window, and then press the "Resume Previous Session" button to continue. The values in the setup window will be ignored in this situation, and your previous settings will be loaded.
