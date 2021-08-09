@@ -2,6 +2,8 @@
 
 [Download the empty base plugin.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/plugin.lua) (Right click and Save As to download the file)
 
+Include the name of the plugin, your name (`author`), and the minimum version of Bizhawk your plugin is tested for (`minversion`).
+
 ## Events
 
 All methods are sent (1) a `data` table that can be used to maintain persistent information, even across reloads, and (2) a `settings` table that contains key-value pairs with settings names as keys and their associated values. Both of these tables are unique to the plugin, so collisions will not happen with other plugins, even if they use the same keys. All methods are optional and any methods that are unused can be safely deleted.
