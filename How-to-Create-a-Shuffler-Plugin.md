@@ -47,6 +47,7 @@ The "Enabled" button is added automatically, but the rest of the settings are ge
 * `type='text'`
   * Creates a text box. The setting will contain the contents of the box as a string
   * Optional key: `default` - if provided, the text box will start pre-filled with the value associated with this key
+  * Optional key: `password` - a boolean specifying whether the box should hide contents with a password character. default: false
 * `type='number'`
   * Creates a text box. The setting will contain the contents of the box as a number
   * Optional key: `datatype` - if provided, the contents of the text box will be restricted based on the `forms.textbox` Bizhawk Lua function
