@@ -30,11 +30,15 @@ Yes! To do this, you can add (or if needed, remove) some games from the `games/`
 
 ***
 
+### _Something something something_ PlayStation games?
+
+Some game data formats come in multiple files. Many of them are handled carefully by the shuffler to ensure that it recognizes them as one single game, such as bin/cue files being automatically paired by the shuffler **so you don't need to do anything funny to make them work, they just work, please just put them all in the games folder and let it run, I promise it works**. If you are playing on an obscure platform and the Bizhawk Shuffler doesn't behave in the way you expect it to, [open an issue on the issue tracker](https://github.com/authorblues/bizhawk-shuffler-2/issues).
+
+***
+
 ### [Some game] won't load on my brand new installation of Bizhawk.
 
 First, check to see if the game will load correctly without the shuffler script. Just try to load it directly in Bizhawk. If Bizhawk loads the file but the shuffler does not, [open an issue on the issue tracker](https://github.com/authorblues/bizhawk-shuffler-2/issues) letting me know about what game didn't work. If Bizhawk is unable to run the game at all, you might simply just be missing the firmware files necessary for that console to run in Bizhawk (this is likely the case with less common platforms). [This is an archive of firmware files specifically packaged for Bizhawk](https://archive.org/details/bizhawk-firmware-2.5.2), but this document may be one day out of date, so try just searching google for "bizhawk firmware archive" and including the version number for something more up-to-date.
-
-Some game data formats come in multiple files. Many of them are handled carefully by the shuffler to ensure that it recognizes them as one single game, but if you are playing on an obscure platform and the Bizhawk Shuffler doesn't behave in the way you expect it to, [open an issue on the issue tracker](https://github.com/authorblues/bizhawk-shuffler-2/issues).
 
 ***
 
