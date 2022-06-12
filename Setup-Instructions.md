@@ -8,7 +8,7 @@ and unpack the `bizhawk-shuffler-2` folder into your Bizhawk installation direct
 
 ![Demonstrating opening the script from the Lua Console inside Bizhawk.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/setup-instructions/step-2-run-shuffler.png)
 
-3. Place any rom supported by Bizhawk in the `games/` folder created by the script. Any rom added to this folder will be part of the shuffler rotation. More files can be added later, and files can be removed as well if needed (but this should not be necessary). Files should be put directly into the `games/` folder, not into subfolders. If a game requires multiple files to run (for instance, bin/cue or ccd/img file sets), the shuffler will handle these situations automatically. No action is required on your part.
+3. Place any rom supported by Bizhawk in the `games/` folder created by the script. Any rom added to this folder will be part of the shuffler rotation. More files can be added later ([please follow these instructions to add games during a session](https://github.com/authorblues/bizhawk-shuffler-2/wiki/Frequently-Asked-Questions#can-i-add-more-games-while-i-have-a-session-in-progress)), and files can be removed as well if needed (but this should not be necessary). Files should be put directly into the `games/` folder, not into subfolders. If a game requires multiple files to run (for instance, bin/cue or ccd/img file sets), the shuffler will handle these situations automatically. No action is required on your part.
 
 ![Demonstrating the newly created games folder in the bizhawk-shuffler-2 directory.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/setup-instructions/step-3-games-folder.png)
 
