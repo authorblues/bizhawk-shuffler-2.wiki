@@ -19,13 +19,14 @@ and unpack the `bizhawk-shuffler-2` folder into your Bizhawk installation direct
 
 ## SETTINGS:
 
-![An example of the Bizhawk shuffler setup window for reference.](https://raw.githubusercontent.com/authorblues/bizhawk-shuffler-2/assets/setup-instructions/step-4-setup-window.png)
+![An example of the Bizhawk shuffler setup window for reference.](https://github.com/authorblues/bizhawk-shuffler-2/assets/14197345/05a80d80-e309-404f-81b3-c6cb8f5d1c30)
 
 * Seed - this value is the seed for the random number generator (if racing with another person, you may wish to choose same seed)
 * Min/Max Swap Time - minimum and maximum number of seconds between game swaps
 * Shuffler Swap Order - how should the shuffler decide in what order games should appear? 
 * Hotkey: Completed Game - this is the hotkey (combo?) you will press to mark a game as complete
     * if background input is not enabled on Bizhawk, this hotkey may not work predictably
+* Output info files for OBS - select which files are written to the output-info folder 
 * Setup Plugins - open window for enabling and configuring special plugins
 * Resuming a run? - check this box to resume a previous session (uses stored config from `shuffler-src/config.lua`)
 
@@ -43,6 +44,8 @@ Select a plugin from the dropdown menu and press "Select" to load its informatio
 * `current-time.txt` - APPROXIMATE time spent on current game during this shuffler
 * `current-swaps.txt` - number of times the shuffler has swapped to the current game
 * `completed-games.txt` - list of games marked as complete, one per line
+
+To enable these files, select the *"Games, Swaps"* or *"Games, Swaps, Timers"* (for `current-time.txt` and `total-time.txt`) option in the shuffler setup window.
 
 To set this up with OBS, create a Text source and enable loading the data from a file, as seen in the properties window below:
 
