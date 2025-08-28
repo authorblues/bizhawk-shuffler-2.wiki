@@ -46,6 +46,6 @@ Swapping discs works slightly differently depending on which console and which e
 
 ![image](https://github.com/authorblues/bizhawk-shuffler-2/assets/14197345/7b3b2583-3eb2-4e6f-b527-c827a892e2b3)
 
-Click `Open Tray`. If the button stays pressed, click it a second time, or disable the `Sticky` option in the `Pads` menu. Move the `Disk Index` slider, then click `Close Tray` (twice if necessary).
+Click `Open Tray`. If the button stays pressed, click it a second time. Move the `Disk Index` slider, then click `Close Tray` (twice if necessary).
 
 Number 0 is the first disc in the bundle, -1 is no disc (empty tray).
