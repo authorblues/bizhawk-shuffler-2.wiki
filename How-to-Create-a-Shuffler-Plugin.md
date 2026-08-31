@@ -42,6 +42,7 @@ The "Enabled" button is added automatically, but the rest of the settings are ge
 * `type='select'`
   * Creates a dropdown menu containing values specified by a table value associated the required key `options`
   * Optional key: `default` - if provided, the dropdown will default to the value associated with this key
+  * Optional key: `ordered` - if true, the dropdown items will be added in their original order and not alphabetically sorted. `options` should be an array-like table such as `{ 'Foo', 'Bar' }`.
 * `type='file'`
   * Creates a button that will open a file select dialog to choose a file. The setting will hold the filename of the chosen file
 * `type='text'`
